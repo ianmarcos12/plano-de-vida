@@ -449,5 +449,5 @@ function treinoInit() {
 }
 function startViewer() { ensureViewer(); FB.liga(); }
 function stopViewer() { FB.parar(); if (window.PV3D && v3 === "pronto" && $("#ex-modal").hidden && !P.on) PV3D.stop(); }
-window.treinoInit = treinoInit; window.renderTreino = renderTreinoTela; window.startViewer = startViewer; window.stopViewer = stopViewer;
+window.__FB = FB; window.treinoInit = treinoInit; window.renderTreino = renderTreinoTela; window.startViewer = startViewer; window.stopViewer = stopViewer;
 })();
