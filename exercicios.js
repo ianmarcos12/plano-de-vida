@@ -54,3 +54,18 @@ window.EXERCICIOS = [
    erros: ["Puxar o pescoço com as mãos", "Subir com impulso"], facil: "Suba menos e cruze os braços no peito.", dificil: "Segure 2 s no alto.", dose: "2 × 12 → 3 × 15." }
 ];
 window.MUSCULOS = { ombros: "Ombros", peito: "Peito", costas: "Costas", bracos: "Braços", core: "Abdômen", gluteos: "Glúteos", coxas: "Coxas", panturrilhas: "Panturrilhas" };
+/* Para que serve cada exercício (texto curto e direto) */
+(function () {
+  const bom = {
+    caminhada: [["flame", "Queima gordura sem estressar o corpo"], ["heart-pulse", "Melhora o fôlego e o coração"], ["shield-check", "Quase não machuca: ótimo para começar"]],
+    trote: [["flame", "Gasta mais energia do que caminhar"], ["heart-pulse", "Aumenta seu condicionamento rápido"], ["zap", "Ajuda a perder gordura da barriga"]],
+    agacha: [["dumbbell", "Fortalece coxas e glúteos, os músculos maiores do corpo"], ["flame", "Gasta muita energia por repetição"], ["shield-check", "Protege joelhos e costas no dia a dia"]],
+    afundo: [["dumbbell", "Trabalha cada perna separada"], ["target", "Melhora equilíbrio e firmeza"], ["flame", "Forte para glúteos e coxas"]],
+    ponte: [["dumbbell", "Acorda e fortalece o glúteo"], ["shield-check", "Alivia a lombar de quem passa muito tempo sentado"], ["target", "Ajuda a firmar o quadril"]],
+    remada: [["dumbbell", "Fortalece as costas e deixa os ombros mais para trás"], ["shield-check", "Melhora a postura de quem usa muito computador"], ["trending-up", "Complementa o peito: o corpo fica equilibrado"]],
+    flexao: [["dumbbell", "Peito, ombros e braço em um só movimento"], ["target", "Também trabalha o abdômen para manter o corpo reto"], ["trending-up", "Fácil de progredir: parede, cadeira, chão"]],
+    prancha: [["target", "Firma a barriga e o tronco todo"], ["shield-check", "Protege a coluna"], ["timer", "Pouco tempo, muito resultado"]],
+    abdominal: [["target", "Fortalece a parte da frente da barriga"], ["dumbbell", "Ajuda a definir quando a gordura baixar"], ["shield-check", "Dá firmeza ao tronco"]]
+  };
+  window.EXERCICIOS.forEach(e => { e.bom = bom[e.id] || []; });
+})();
